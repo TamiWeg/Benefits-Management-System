@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+**/bin/
+**/obj/
+**/dist/
+**/build/
+
+# Logs
+**/logs/
+*.log
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Test files
+*.csv
+!beneficiaries_import_sample.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Invalid Windows filenames
+nul
+**/nul

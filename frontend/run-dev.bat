@@ -1,0 +1,3 @@
+@echo off
+echo Starting Grant Management Frontend (Development)...
+npm run dev
